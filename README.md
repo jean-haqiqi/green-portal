@@ -1,2 +1,2 @@
 # green-portal
-Aportal to free net
+A portal to free net
